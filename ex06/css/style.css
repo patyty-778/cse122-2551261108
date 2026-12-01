@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 28px 20px;
+    font-family: "Times New Roman", Georgia, serif;
+    background-color: #FAF3E0;
+    color: #111111;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.page-title {
+    margin: 0 0 24px 0;
+    text-align: center;
+    color: #E65100;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+.left-col {
+    flex: 0 0 240px;
+    text-align: center;
+}
+
+.dish-img {
+    max-width: 100%;
+    height: auto;
+    display: inline-block;
+}
+
+.right-col {
+    flex: 1;
+}
+
+.food-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1.05rem;
+}
+
+    .food-table thead th {
+        background-color: #E65100;
+        color: #FFFFFF;
+        font-weight: bold;
+        padding: 12px 14px;
+    }
+
+    .food-table tbody td {
+        padding: 11px 14px;
+        border-bottom: 1px solid #E0D6C2;
+    }
+
+    .food-table tbody tr:nth-child(odd) {
+        background-color: #FFFFFF;
+    }
+
+    .food-table tbody tr:nth-child(even) {
+        background-color: #FDF8EF;
+    }
+
+.col-stt {
+    width: 60px;
+    text-align: center;
+}
+
+.col-name {
+    text-align: left;
+}
