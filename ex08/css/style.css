@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+.portal-wrapper {
+    max-width: 1080px;
+    margin: 0 auto;
+    background-color: #ffffff;
+}
+
+.portal-header {
+    padding: 14px 20px;
+    border-bottom: 2px solid #1668C1;
+}
+
+    .portal-header h1 {
+        margin: 0;
+        font-size: 1.55rem;
+        font-weight: 700;
+        color: #1668C1;
+    }
+
+.portal-body {
+    display: flex;
+    align-items: stretch;
+}
+
+.sidebar {
+    width: 210px;
+    flex-shrink: 0;
+    background-color: #f6f9fc;
+    border-right: 1px solid #e3ebf2;
+    padding: 16px 14px;
+}
+
+.sidebar-title {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    color: #667085;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.nav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+    .nav-list li {
+        margin-bottom: 8px;
+    }
+
+    .nav-list a {
+        text-decoration: none;
+        color: #1668C1;
+        font-size: 0.92rem;
+    }
+
+        .nav-list a:hover {
+            text-decoration: underline;
+        }
+
+.main-content {
+    flex: 1;
+    padding: 16px 20px 28px;
+}
+
+.category-section {
+    margin-bottom: 22px;
+}
+
+.category-heading {
+    margin: 0 0 14px 0;
+    padding: 7px 12px;
+    background-color: #1668C1;
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 700;
+    border-radius: 3px;
+}
+
+.post-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 10px 0 14px;
+    border-bottom: 1px dashed #d8e2ec;
+}
+
+.post-text {
+    flex: 1;
+}
+
+.post-title {
+    margin: 0 0 6px 0;
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+    .post-title a {
+        text-decoration: none;
+        color: #1668C1;
+    }
+
+        .post-title a:hover {
+            text-decoration: underline;
+        }
+
+.post-summary {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: #333333;
+}
+
+.post-thumb {
+    width: 140px;
+    height: auto;
+    flex-shrink: 0;
+    display: block;
+    border-radius: 3px;
+}
+
+.empty-category {
+    margin: 8px 0 12px;
+    font-size: 0.88rem;
+    color: #666666;
+}
+
+.back-to-top {
+    text-align: right;
+    margin-top: 8px;
+}
+
+    .back-to-top a {
+        font-size: 0.82rem;
+        color: #1668C1;
+        text-decoration: none;
+    }
+
+        .back-to-top a:hover {
+            text-decoration: underline;
+        }
