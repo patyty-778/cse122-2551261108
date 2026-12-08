@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef4f6;
+    color: #1e293b;
+}
+
+.the-form {
+    width: 660px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+}
+
+.form-header {
+    background-color: #0f766e;
+    color: #FFFFFF;
+    padding: 20px 26px;
+}
+
+    .form-header h1 {
+        margin: 0 0 6px 0;
+        font-size: 1.45rem;
+        font-weight: 700;
+    }
+
+    .form-header p {
+        margin: 0;
+        font-size: 0.92rem;
+        opacity: 0.95;
+    }
+
+.form-body {
+    padding: 24px 26px 28px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.nhom-nhap {
+    margin-bottom: 16px;
+}
+
+    .nhom-nhap label {
+        display: block;
+        margin-bottom: 6px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: #1e293b;
+    }
+
+    .nhom-nhap input,
+    .nhom-nhap select,
+    .nhom-nhap textarea {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        font-family: inherit;
+        font-size: 0.92rem;
+        color: #0f172a;
+        background-color: #ffffff;
+    }
+
+        .nhom-nhap input:focus,
+        .nhom-nhap select:focus,
+        .nhom-nhap textarea:focus {
+            outline: none;
+            border-color: #0f766e;
+        }
+
+    .nhom-nhap textarea {
+        resize: vertical;
+    }
+
+.dong-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+    .dong-checkbox input[type="checkbox"] {
+        width: 16px;
+        height: 16px;
+        accent-color: #0f766e;
+        cursor: pointer;
+    }
+
+    .dong-checkbox label {
+        font-size: 0.9rem;
+        color: #334155;
+        cursor: pointer;
+    }
+
+.dong-nut {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-gui,
+.btn-reset {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-gui {
+    background-color: #0f766e;
+    color: #ffffff;
+}
+
+    .btn-gui:hover {
+        background-color: #0d5f59;
+    }
+
+.btn-reset {
+    background-color: #e2e8f0;
+    color: #1e293b;
+}
+
+    .btn-reset:hover {
+        background-color: #cbd5e1;
+    }
