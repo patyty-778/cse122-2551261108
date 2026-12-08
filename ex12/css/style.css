@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("../images/Nen.gif");
+    background-repeat: repeat;
+    background-color: #eef3f8;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.khung-bai {
+    width: 420px;
+    max-width: 100%;
+    background-color: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.14);
+}
+
+.to-lich {
+    border: 1px solid #ccc;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    padding: 16px 12px;
+    text-align: center;
+    font-family: "Times New Roman", Georgia, serif;
+}
+
+.nam {
+    color: #C62828;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.thang {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.ngay {
+    color: #C62828;
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.05;
+    margin-bottom: 6px;
+}
+
+.thu {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.chao {
+    color: #C62828;
+    font-size: 17px;
+    font-style: italic;
+    text-align: center;
+    margin: 16px 0;
+}
+
+.form-lich {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+    justify-content: center;
+    border: 2px solid #1565C0;
+    border-radius: 8px;
+    padding: 12px;
+    background-color: #FFFFFF;
+}
+
+.o-nhap {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+    .o-nhap label {
+        font-size: 13px;
+        font-weight: bold;
+        color: #1e293b;
+        margin-bottom: 4px;
+    }
+
+    .o-nhap input {
+        width: 100%;
+        padding: 6px;
+        border: 1px solid #cbd5e1;
+        border-radius: 5px;
+        text-align: center;
+        font-size: 14px;
+    }
+
+        .o-nhap input:focus {
+            outline: none;
+            border-color: #1565C0;
+        }
+
+.btn-in {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #1565C0;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+    .btn-in:hover {
+        background-color: #0d47a1;
+    }
