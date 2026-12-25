@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="phong-thi-nghiem">
+        <div class="khung-anh">
+            <img src="images/hoahong.gif" alt="Hoa hồng" id="anh-mau" class="fx-gray">
+            <p class="chu-nghe-thuat">Special For You</p>
+        </div>
+
+        <div class="thanh-nut" id="thanh-nut">
+            <button type="button" class="nut active" data-fx="gray">Gray</button>
+            <button type="button" class="nut" data-fx="xray">Xray</button>
+            <button type="button" class="nut" data-fx="invert">Invert</button>
+            <button type="button" class="nut" data-fx="fliph">FlipH</button>
+            <button type="button" class="nut" data-fx="flipv">FlipV</button>
+            <button type="button" class="nut" data-fx="glow">Glow</button>
+            <button type="button" class="nut" data-fx="shadow">Shadow</button>
+            <button type="button" class="nut" data-fx="bold-shadow">Bold Shadow</button>
+            <button type="button" class="nut" data-fx="drop-shadow">DropShadow</button>
+            <button type="button" class="nut" data-fx="blur">Blur</button>
+            <button type="button" class="nut" data-fx="wave">Wave</button>
+            <button type="button" class="nut" data-fx="mask">Mask</button>
+            <button type="button" class="nut" data-fx="alpha">Alpha</button>
+        </div>
+    </main>
+
+    <!-- Bộ lọc SVG tạo hiệu ứng gợn sóng (Wave) -->
+    <svg width="0" height="0" style="position: absolute;">
+        <defs>
+            <filter id="song">
+                <feTurbulence type="turbulence" baseFrequency="0.03 0.08" numOctaves="2" result="nhieu" />
+                <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="12" xChannelSelector="R" yChannelSelector="G" />
+            </filter>
+        </defs>
+    </svg>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

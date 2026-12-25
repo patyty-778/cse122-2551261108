@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #0b0f13;
+    color: #f9fafb;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 28px 16px;
+}
+
+.phong-thi-nghiem {
+    width: 100%;
+    max-width: 820px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.khung-anh {
+    width: 100%;
+    max-width: 520px;
+    background-color: #1c2226;
+    border-radius: 12px;
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+    .khung-anh img {
+        max-width: 100%;
+        max-height: 240px;
+        display: block;
+        transition: filter 0.35s ease, transform 0.35s ease;
+    }
+
+.chu-nghe-thuat {
+    font-size: 26px;
+    font-style: italic;
+    font-weight: 700;
+    background: linear-gradient(90deg, #ffd700, #fff4a3, #d4a017, #ffd700);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.thanh-nut {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.nut {
+    background-color: #1c2226;
+    color: #e5e7eb;
+    border: 1px solid #374151;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+    .nut:hover {
+        background-color: #273038;
+    }
+
+    .nut.active {
+        background-color: #0d6efd;
+        border-color: #0d6efd;
+        color: #ffffff;
+    }
+
+/* 13 hiệu ứng CSS3 Filter & Transform */
+.fx-gray {
+    filter: grayscale(1);
+}
+
+.fx-xray {
+    filter: invert(1) grayscale(1);
+}
+
+.fx-invert {
+    filter: invert(1);
+}
+
+.fx-fliph {
+    transform: scaleX(-1);
+}
+
+.fx-flipv {
+    transform: scaleY(-1);
+}
+
+.fx-glow {
+    filter: drop-shadow(0 0 14px #ffd700);
+}
+
+.fx-shadow {
+    filter: drop-shadow(4px 4px 6px rgba(0, 0, 0, 0.7));
+}
+
+.fx-bold-shadow {
+    filter: drop-shadow(6px 6px 0 #000000);
+}
+
+.fx-drop-shadow {
+    filter: drop-shadow(12px 12px 14px rgba(0, 0, 0, 0.85));
+}
+
+.fx-blur {
+    filter: blur(3px);
+}
+
+.fx-wave {
+    filter: url(#song);
+    transform: skewX(6deg);
+}
+
+.fx-mask {
+    filter: contrast(1.8) brightness(0.85);
+}
+
+.fx-alpha {
+    filter: opacity(0.4);
+}
